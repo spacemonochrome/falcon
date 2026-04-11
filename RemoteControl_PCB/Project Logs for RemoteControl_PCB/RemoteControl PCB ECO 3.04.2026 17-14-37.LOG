@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=5V_VCC Pin=J7-1
+Removed Pin From Net: NetName=3.3V_STM32 Pin=J7-3
+Removed Pin From Net: NetName=5V_VCC Pin=J10-1
+Removed Pin From Net: NetName=3.3V_ESP32 Pin=J10-3
+Removed Member From Class: ClassName=RemoteControl Member=J7
+Removed Member From Class: ClassName=RemoteControl Member=J10
+Change Component Comment : Designator=U6 Old Comment=E32-900T20D New Comment=Ebyte Lora - E32-900T20D
+Added Pin To Net: NetName=5V_VCC Pin=J4-13
+Added Pin To Net: NetName=5V_VCC Pin=U10-14
+Added Member To Class: ClassName=RemoteControl Member=Component BATT2 Keystone 1043P 18650 Battery Holder

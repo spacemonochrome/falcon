@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=GND Pin=C8-2
+Removed Pin From Net: NetName=GND Pin=REG3-1
+Removed Pin From Net: NetName=5V_VCC Pin=REG3-3
+Removed Member From Class: ClassName=RemoteControl Member=C8
+Removed Member From Class: ClassName=RemoteControl Member=REG3
+Change Component Comment : Designator=U6 Old Comment=E32-900T20D New Comment=Ebyte Lora - E32-900T20D
+Change Component Comment : Designator=U10 Old Comment=ILI9341 Module 2.8" New Comment=ILI9341 Module
+Added Pin To Net: NetName=3.3V_ESP32 Pin=J10-3
+Added Pin To Net: NetName=NetJ10_2 Pin=J10-2
+Added Pin To Net: NetName=NetJ10_2 Pin=U10-14
+Added Net: Name=NetJ10_2
+Added Member To Class: ClassName=RemoteControl Member=Component J7 1x3 CONN

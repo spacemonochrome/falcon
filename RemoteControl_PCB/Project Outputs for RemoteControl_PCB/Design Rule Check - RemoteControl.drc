@@ -1,0 +1,401 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\hfk47\Documents\GitHub\falcon\RemoteControl_PCB\RemoteControl.PcbDoc
+Date     : 23.03.2026
+Time     : 21:53:45
+
+Processing Rule : Clearance Constraint (Gap=0.15mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C11-2(85.904mm,249.682mm) on Top Layer And Pad B1-0(85.979mm,254.889mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NRST Between Pad B1-1(77.851mm,254.889mm) on Top Layer And Pad U4-7(96.52mm,62.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-0(143.536mm,58.3mm) on Top Layer And Pad B3-0(143.661mm,66.8mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad BATT2-N(137.71mm,61.976mm) on Multi-Layer And Pad B2-0(143.536mm,58.3mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-0(143.536mm,58.3mm) on Top Layer And Pad R45-2(145.923mm,38.429mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetB2_1 Between Pad B2-1(151.664mm,58.3mm) on Top Layer And Pad C4-1(215.9mm,111.581mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad B3-0(143.661mm,66.8mm) on Top Layer And Pad U1-2(158.365mm,63.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetB3_1 Between Pad B3-1(151.789mm,66.8mm) on Top Layer And Pad C7-1(205.74mm,113.284mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad BATT1-N(137.71mm,87.503mm) on Multi-Layer And Pad R46-2(146.05mm,86.181mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_P+ Between Pad BATT2-P(65.49mm,61.976mm) on Multi-Layer And Pad BATT1-P(65.49mm,87.503mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_P+ Between Pad BATT1-P(65.49mm,87.503mm) on Multi-Layer And Pad U11-13(71.374mm,226.219mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (108.9mm,67.3mm) from Top Layer to Bottom Layer And Pad BATT2-N(137.71mm,61.976mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_P+ Between Pad BATT3-P(65.49mm,36.703mm) on Multi-Layer And Pad BATT2-P(65.49mm,61.976mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad BATT3-N(137.71mm,36.703mm) on Multi-Layer And Pad R45-2(145.923mm,38.429mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_P+ Between Pad BATT3-P(65.49mm,36.703mm) on Multi-Layer And Pad R43-2(216.789mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad C10-1(79.375mm,239.724mm) on Top Layer And Pad C11-1(84.276mm,249.682mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad J7-3(44.533mm,111.197mm) on Multi-Layer And Pad C10-1(79.375mm,239.724mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C10-2(79.375mm,241.352mm) on Top Layer And Pad C11-2(85.904mm,249.682mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C5-2(64.008mm,241.098mm) on Top Layer And Pad C10-2(79.375mm,241.352mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NRST Between Pad C1-1(251.206mm,67.691mm) on Top Layer And Pad R3-2(256.794mm,63.679mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NRST Between Pad U4-7(96.52mm,62.25mm) on Top Layer And Pad C1-1(251.206mm,67.691mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad C11-1(84.276mm,249.682mm) on Top Layer And Pad C12-1(95.377mm,244.4mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C11-2(85.904mm,249.682mm) on Top Layer And Pad J1-6(100.965mm,250.571mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C6-2(232.791mm,66.854mm) on Top Layer And Pad C1-2(251.206mm,69.319mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R37-2(247.65mm,58.98mm) on Top Layer And Pad C1-2(251.206mm,69.319mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad C13-1(90.857mm,233.045mm) on Top Layer And Pad C12-1(95.377mm,244.4mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad C12-1(95.377mm,244.4mm) on Top Layer And Pad J1-4(100.965mm,245.491mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C13-2(89.229mm,233.045mm) on Top Layer And Pad C12-2(95.377mm,242.772mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C12-2(95.377mm,242.772mm) on Top Layer And Pad J1-6(100.965mm,250.571mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad C9-1(90.857mm,228.981mm) on Top Layer And Pad C13-1(90.857mm,233.045mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C9-2(89.229mm,228.981mm) on Top Layer And Pad C13-2(89.229mm,233.045mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C15-1(29.591mm,201.37mm) on Top Layer And Pad C14-1(31.496mm,201.37mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C14-1(31.496mm,201.37mm) on Top Layer And Pad C16-1(33.909mm,201.37mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C15-2(29.591mm,202.998mm) on Top Layer And Pad C14-2(31.496mm,202.998mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C14-2(31.496mm,202.998mm) on Top Layer And Pad C16-2(33.909mm,202.998mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C16-1(33.909mm,201.37mm) on Top Layer And Pad C17-1(35.941mm,201.37mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C16-2(33.909mm,202.998mm) on Top Layer And Pad C17-2(35.941mm,202.998mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C17-1(35.941mm,201.37mm) on Top Layer And Pad C18-1(38.1mm,201.37mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C17-2(35.941mm,202.998mm) on Top Layer And Pad C18-2(38.1mm,202.998mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C18-1(38.1mm,201.37mm) on Top Layer And Pad REG2-2(72.1mm,140.05mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C18-2(38.1mm,202.998mm) on Top Layer And Pad U10-13(58.977mm,151.346mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C18-2(38.1mm,202.998mm) on Top Layer And Pad U11-25(69.374mm,227.469mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C19-1(293.497mm,152.729mm) on Top Layer And Pad C20-1(299.339mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad R7-1(216.408mm,121.106mm) on Top Layer And Pad C19-1(293.497mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C19-2(293.497mm,154.357mm) on Top Layer And Pad C20-2(299.339mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R12-1(227.584mm,111.2mm) on Top Layer And Pad C19-2(293.497mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C20-1(299.339mm,152.729mm) on Top Layer And Pad C21-1(305.181mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C20-2(299.339mm,154.357mm) on Top Layer And Pad C21-2(305.181mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net EN_A Between Pad Q1-3(144.564mm,81.671mm) on Top Layer And Pad C2-1(187.96mm,121.487mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net EN_A Between Pad C2-1(187.96mm,121.487mm) on Top Layer And Pad R11-2(199.39mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C21-1(305.181mm,152.729mm) on Top Layer And Pad C22-1(310.515mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C21-2(305.181mm,154.357mm) on Top Layer And Pad C22-2(310.515mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C2-2(187.96mm,123.115mm) on Top Layer And Pad R15-1(188.214mm,112.343mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-1(161.517mm,119.485mm) on Multi-Layer And Pad C2-2(187.96mm,123.115mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C22-1(310.515mm,152.729mm) on Top Layer And Pad C23-1(316.357mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C22-2(310.515mm,154.357mm) on Top Layer And Pad C23-2(316.357mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C23-1(316.357mm,152.729mm) on Top Layer And Pad C24-1(322.199mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C23-2(316.357mm,154.357mm) on Top Layer And Pad C24-2(322.199mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad C24-1(322.199mm,152.729mm) on Top Layer And Pad C25-1(328.041mm,152.729mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C24-2(322.199mm,154.357mm) on Top Layer And Pad C25-2(328.041mm,154.357mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_1 Between Pad U11-21(69.624mm,229.469mm) on Top Layer And Pad C26-1(242.062mm,57.733mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_2 Between Pad L2-1(94.547mm,35.3mm) on Top Layer And Pad C26-2(242.062mm,59.361mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net REGN Between Pad R36-2(247.015mm,50.471mm) on Top Layer And Pad C27-1(256.921mm,37.413mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C8-2(255.27mm,50.725mm) on Top Layer And Pad C27-2(256.921mm,39.041mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C27-2(256.921mm,39.041mm) on Top Layer And Pad R38-1(268.605mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R40-1(251.079mm,37.032mm) on Top Layer And Pad C27-2(256.921mm,39.041mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad L1-1(114.194mm,37.5mm) on Top Layer And Pad C28-1(245.237mm,37.413mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D6-A(239.649mm,38.66mm) on Top Layer And Pad C28-2(245.237mm,39.041mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C28-2(245.237mm,39.041mm) on Top Layer And Pad R40-1(251.079mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C29-1(228.473mm,37.413mm) on Top Layer And Pad R41-2(233.807mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R47-2(198.628mm,39.168mm) on Top Layer And Pad C29-1(228.473mm,37.413mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC29_2 Between Pad U11-23(68.624mm,229.469mm) on Top Layer And Pad C29-2(228.473mm,39.041mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC3_1 Between Pad C3-1(64.008mm,246.611mm) on Top Layer And Pad X1-2(88.7mm,66.98mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C5-2(64.008mm,241.098mm) on Top Layer And Pad C3-2(64.008mm,244.983mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetB2_1 Between Pad C4-1(215.9mm,111.581mm) on Top Layer And Pad R13-1(221.742mm,111.2mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C7-2(205.74mm,114.912mm) on Top Layer And Pad C4-2(215.9mm,113.209mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C4-2(215.9mm,113.209mm) on Top Layer And Pad R12-1(227.584mm,111.2mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC5_1 Between Pad C5-1(64.008mm,239.47mm) on Top Layer And Pad X1-1(88.7mm,56.82mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad C6-1(232.791mm,65.226mm) on Top Layer And Pad D1-A(234.24mm,50.292mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetB3_1 Between Pad C7-1(205.74mm,113.284mm) on Top Layer And Pad R16-1(210.312mm,111.835mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R14-1(199.39mm,112.343mm) on Top Layer And Pad C7-2(205.74mm,114.912mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC8_1 Between Pad U10-14(58.977mm,153.886mm) on Multi-Layer And Pad C8-1(255.27mm,49.097mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C8-2(255.27mm,50.725mm) on Top Layer And Pad R17-2(261.112mm,58.472mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U11-18(71.374mm,228.719mm) on Top Layer And Pad C9-2(89.229mm,228.981mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C9-2(89.229mm,228.981mm) on Top Layer And Pad U12-1(96.647mm,219.921mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R22-2(211.201mm,51.995mm) on Top Layer And Pad D1-A(234.24mm,50.292mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD1_C Between Pad D1-C(232.612mm,50.292mm) on Top Layer And Pad R17-1(261.112mm,56.844mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD2_A Between Pad R18-1(217.043mm,50.367mm) on Top Layer And Pad D2-A(223.953mm,50.292mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net CON_LED Between Pad U4-4(96.52mm,63.75mm) on Top Layer And Pad D2-C(222.325mm,50.292mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D6-A(239.649mm,38.66mm) on Top Layer And Pad R35-2(241.173mm,50.471mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R41-2(233.807mm,38.66mm) on Top Layer And Pad D6-A(239.649mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD6_C Between Pad R42-1(222.631mm,37.032mm) on Top Layer And Pad D6-C(239.649mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D7-A(188.341mm,38.66mm) on Top Layer And Pad R47-2(198.628mm,39.168mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U13-H3(164.465mm,29.146mm) on Multi-Layer And Pad D7-A(188.341mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetD7_C Between Pad D7-C(188.341mm,37.032mm) on Top Layer And Pad R44-1(211.455mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad J10-1(51.1mm,163.78mm) on Multi-Layer And Pad REG3-3(75.12mm,153.403mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC8_1 Between Pad J10-2(51.1mm,161.24mm) on Multi-Layer And Pad U10-14(58.977mm,153.886mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ10_3 Between Pad J10-3(51.1mm,158.7mm) on Multi-Layer And Pad REG3-2(72.82mm,153.403mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad J1-4(100.965mm,245.491mm) on Multi-Layer And Pad J1-1(103.505mm,245.491mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U11-24(68.124mm,229.469mm) on Top Layer And Pad J11-1(96.393mm,228.092mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad J11-2(96.393mm,230.632mm) on Multi-Layer And Pad J5-1(96.647mm,272.034mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad REG3-3(75.12mm,153.403mm) on Top Layer And Pad J11-2(96.393mm,230.632mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_LS Between Pad J11-3(96.393mm,233.172mm) on Multi-Layer And Pad U12-3(96.647mm,218.821mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_2 Between Pad J1-2(103.505mm,248.031mm) on Multi-Layer And Pad R1-2(233.299mm,74.22mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-6(100.965mm,250.571mm) on Multi-Layer And Pad J1-3(103.505mm,250.571mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-3(103.505mm,250.571mm) on Multi-Layer And Pad J5-4(104.267mm,272.034mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad J1-4(100.965mm,245.491mm) on Multi-Layer And Pad J5-3(101.727mm,272.034mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ1_5 Between Pad J1-5(100.965mm,248.031mm) on Multi-Layer And Pad R2-1(239.649mm,70.052mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_LS Between Pad J2-1(149.5mm,135.917mm) on Multi-Layer And Pad R39-1(262.763mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_LS Between Pad U12-3(96.647mm,218.821mm) on Top Layer And Pad J2-1(149.5mm,135.917mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net I2C_SDA Between Pad U4-46(98.95mm,66.68mm) on Top Layer And Pad J2-2(149.5mm,138.457mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net I2C_SCL Between Pad U4-45(99.45mm,66.68mm) on Top Layer And Pad J2-3(149.5mm,140.997mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J2-4(149.5mm,143.537mm) on Multi-Layer And Pad U2-1(161.517mm,119.485mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-47(120.612mm,145.321mm) on Top Layer And Pad J2-4(149.5mm,143.537mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TX Between Pad J3-1(106.54mm,102.9mm) on Multi-Layer And Pad U5-34(129.462mm,149.441mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J3-5(96.38mm,102.9mm) on Multi-Layer And Pad J3-10(96.38mm,105.44mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net RX Between Pad J3-2(104mm,102.9mm) on Multi-Layer And Pad U5-35(129.462mm,150.711mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net EN Between Pad J3-3(101.46mm,102.9mm) on Multi-Layer And Pad U5-3(111.962mm,151.981mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net IO0 Between Pad J3-4(98.92mm,102.9mm) on Multi-Layer And Pad U5-25(129.462mm,138.011mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (95.45mm,84.1mm)(95.55mm,84mm) on Top Layer And Pad J3-5(96.38mm,102.9mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ3_6 Between Pad J3-6(106.54mm,105.44mm) on Multi-Layer And Pad U1-21(160.55mm,64.935mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ3_7 Between Pad J3-7(104mm,105.44mm) on Multi-Layer And Pad U1-20(161.05mm,64.935mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net EN_A Between Pad J3-8(101.46mm,105.44mm) on Multi-Layer And Pad Q1-3(144.564mm,81.671mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net IO0_A Between Pad J3-9(98.92mm,105.44mm) on Multi-Layer And Pad Q2-3(135.4mm,69.316mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net UART1_TX Between Pad J4-10(34.373mm,116.697mm) on Multi-Layer And Pad U4-31(104.88mm,62.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net UART1_RX Between Pad J4-11(36.913mm,116.697mm) on Multi-Layer And Pad U4-30(104.88mm,62.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Lora_AUX Between Pad J4-12(39.453mm,116.697mm) on Multi-Layer And Pad U4-29(104.88mm,61.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GPIO_LORA1 Between Pad J4-8(29.293mm,116.697mm) on Multi-Layer And Pad U4-2(96.52mm,64.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GPIO_LORA2 Between Pad J4-9(31.833mm,116.697mm) on Multi-Layer And Pad U4-25(104.88mm,59.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad J5-2(99.187mm,272.034mm) on Multi-Layer And Pad U5-2(111.962mm,153.251mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad J6-1(105.08mm,74.7mm) on Multi-Layer And Pad U14-V1(151.765mm,88.456mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad J7-1(39.453mm,111.197mm) on Multi-Layer And Pad REG2-3(69.8mm,140.05mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D2 Between Pad J8-1(85.939mm,148.874mm) on Top Layer [Unplated] And Pad U5-17(111.962mm,134.201mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D3 Between Pad J8-2(87.039mm,148.874mm) on Top Layer [Unplated] And Pad U5-18(111.962mm,132.931mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_CMD Between Pad J8-3(88.139mm,148.874mm) on Top Layer [Unplated] And Pad U5-19(111.962mm,131.661mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad REG2-2(72.1mm,140.05mm) on Top Layer And Pad J8-4(89.239mm,148.874mm) on Top Layer [Unplated] 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad J8-4(89.239mm,148.874mm) on Top Layer [Unplated] And Pad U5-2(111.962mm,153.251mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_CK Between Pad J8-5(90.339mm,148.874mm) on Top Layer [Unplated] And Pad U5-20(129.462mm,131.661mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad REG3-1(70.52mm,153.403mm) on Top Layer And Pad J8-6(91.439mm,148.874mm) on Top Layer [Unplated] 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J8-6(91.439mm,148.874mm) on Top Layer [Unplated] And Pad U5-1(111.962mm,154.521mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D0 Between Pad J8-7(92.539mm,148.874mm) on Top Layer [Unplated] And Pad U5-21(129.462mm,132.931mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D1 Between Pad J8-8(93.639mm,148.874mm) on Top Layer [Unplated] And Pad U5-22(129.462mm,134.201mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_P Between Pad J8-9(94.739mm,148.874mm) on Top Layer [Unplated] And Pad U5-4(111.962mm,150.711mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad L2-2(99.253mm,35.3mm) on Top Layer And Pad L1-1(114.194mm,37.5mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetL1_2 Between Pad U12-2(96.797mm,219.371mm) on Top Layer And Pad L1-2(118.9mm,37.5mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_2 Between Pad U11-19(70.624mm,229.469mm) on Top Layer And Pad L2-1(94.547mm,35.3mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad U12-5(98.247mm,219.121mm) on Top Layer And Pad L2-2(99.253mm,35.3mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ1_1 Between Pad Q1-1(143.675mm,79.639mm) on Top Layer And Pad R4-1(183.134mm,120.344mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ1_2 Between Pad Q1-2(145.453mm,79.639mm) on Top Layer And Pad U1-19(161.55mm,64.935mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ2_1 Between Pad Q2-1(134.511mm,67.284mm) on Top Layer And Pad R9-1(205.232mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ2_2 Between Pad Q2-2(136.289mm,67.284mm) on Top Layer And Pad U1-23(159.55mm,64.935mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net IO0_A Between Pad Q2-3(135.4mm,69.316mm) on Top Layer And Pad R10-2(193.548mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R10-1(193.548mm,121.106mm) on Top Layer And Pad R11-1(199.39mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad U5-2(111.962mm,153.251mm) on Top Layer And Pad R10-1(193.548mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net IO0_A Between Pad R10-2(193.548mm,122.734mm) on Top Layer And Pad R13-2(221.742mm,112.828mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BOOT1 Between Pad U4-20(101.45mm,58.32mm) on Top Layer And Pad R1-1(233.299mm,72.592mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R11-1(199.39mm,121.106mm) on Top Layer And Pad R20-2(199.517mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R11-1(199.39mm,121.106mm) on Top Layer And Pad R8-2(211.074mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net EN_A Between Pad R11-2(199.39mm,122.734mm) on Top Layer And Pad R16-2(210.312mm,113.463mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR7_2 Between Pad R7-2(216.408mm,122.734mm) on Top Layer And Pad R12-2(227.584mm,112.828mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R15-1(188.214mm,112.343mm) on Top Layer And Pad R14-1(199.39mm,112.343mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR14_2 Between Pad U3-B5(167.819mm,64.341mm) on Top Layer And Pad R14-2(199.39mm,113.971mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR15_2 Between Pad U3-A5(167.819mm,61.341mm) on Top Layer And Pad R15-2(188.214mm,113.971mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R37-2(247.65mm,58.98mm) on Top Layer And Pad R17-2(261.112mm,58.472mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad R18-2(217.043mm,51.995mm) on Top Layer And Pad R3-1(256.794mm,62.051mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad R48-2(204.47mm,39.168mm) on Top Layer And Pad R18-2(217.043mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_CMD Between Pad U5-19(111.962mm,131.661mm) on Top Layer And Pad R19-1(193.675mm,50.367mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R19-2(193.675mm,51.995mm) on Top Layer And Pad R20-2(199.517mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R23-1(187.833mm,50.367mm) on Top Layer And Pad R19-2(193.675mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D3 Between Pad U5-18(111.962mm,132.931mm) on Top Layer And Pad R20-1(199.517mm,50.367mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R20-2(199.517mm,51.995mm) on Top Layer And Pad R21-2(205.359mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D2 Between Pad U5-17(111.962mm,134.201mm) on Top Layer And Pad R21-1(205.359mm,50.367mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad R21-2(205.359mm,51.995mm) on Top Layer And Pad R22-2(211.201mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BOOT0 Between Pad U4-44(99.95mm,66.68mm) on Top Layer And Pad R2-2(239.649mm,71.68mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D0 Between Pad U5-21(129.462mm,132.931mm) on Top Layer And Pad R22-1(211.201mm,50.367mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad U1-7(159.05mm,61.065mm) on Top Layer And Pad R23-1(187.833mm,50.367mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SDIO_D1 Between Pad U5-22(129.462mm,134.201mm) on Top Layer And Pad R23-2(187.833mm,51.995mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR25_1 Between Pad R27-2(42.1mm,68.714mm) on Top Layer And Pad R25-1(46.7mm,61.486mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U8-B1A(36.703mm,52.006mm) on Multi-Layer And Pad R25-2(46.7mm,63.114mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U9-H1(37.338mm,75.755mm) on Multi-Layer And Pad R25-2(46.7mm,63.114mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_DP Between Pad R27-1(42.1mm,67.086mm) on Top Layer And Pad U4-33(104.88mm,63.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR25_1 Between Pad U7-A6(33.355mm,64.85mm) on Top Layer And Pad R27-2(42.1mm,68.714mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net USB_DM Between Pad R28-1(42.1mm,62.386mm) on Top Layer And Pad U4-32(104.88mm,63.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR28_2 Between Pad U7-A7(33.355mm,64.35mm) on Top Layer And Pad R28-2(42.1mm,64.014mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R31-1(38.2mm,60.786mm) on Top Layer And Pad R29-1(38.2mm,65.286mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R29-1(38.2mm,65.286mm) on Top Layer And Pad U9-H3(42.418mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetR29_2 Between Pad U7-A5(33.355mm,65.85mm) on Top Layer And Pad R29-2(38.2mm,66.914mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net I2C_SCL Between Pad R30-1(192.786mm,37.413mm) on Top Layer And Pad R48-1(204.47mm,37.54mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net I2C_SCL Between Pad U4-45(99.45mm,66.68mm) on Top Layer And Pad R30-1(192.786mm,37.413mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad R30-2(192.786mm,39.041mm) on Top Layer And Pad R48-2(204.47mm,39.168mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U13-H1(159.385mm,29.146mm) on Multi-Layer And Pad R30-2(192.786mm,39.041mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-B1_A12(33.355mm,61.4mm) on Top Layer And Pad R31-1(38.2mm,60.786mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR31_2 Between Pad U7-B5(33.355mm,62.85mm) on Top Layer And Pad R31-2(38.2mm,62.414mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Buton2 Between Pad R33-1(56.769mm,41.327mm) on Top Layer And Pad U4-19(100.95mm,58.32mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Buton2 Between Pad U8-B2A(36.703mm,46.926mm) on Multi-Layer And Pad R33-1(56.769mm,41.327mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U8-H3(42.418mm,29.146mm) on Multi-Layer And Pad R33-2(56.769mm,39.699mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Buton1 Between Pad R34-1(56.769mm,87.936mm) on Top Layer And Pad U4-3(96.52mm,64.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Buton1 Between Pad U9-B2A(36.703mm,93.535mm) on Multi-Layer And Pad R34-1(56.769mm,87.936mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U9-H3(42.418mm,75.755mm) on Multi-Layer And Pad R34-2(56.769mm,86.308mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Track (47.4mm,102.1mm)(47.4mm,113.83mm) on Top Layer And Pad R34-2(56.769mm,86.308mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R34-2(56.769mm,86.308mm) on Top Layer And Track (79.8mm,84.1mm)(95.45mm,84.1mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR35_1 Between Pad R35-1(241.173mm,48.843mm) on Top Layer And Pad R36-1(247.015mm,48.843mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR35_1 Between Pad U11-11(70.124mm,225.469mm) on Top Layer And Pad R35-1(241.173mm,48.843mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net REGN Between Pad U11-22(69.124mm,229.469mm) on Top Layer And Pad R36-2(247.015mm,50.471mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR37_1 Between Pad U11-12(70.624mm,225.469mm) on Top Layer And Pad R37-1(247.65mm,57.352mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR38_2 Between Pad U11-10(69.624mm,225.469mm) on Top Layer And Pad R38-2(268.605mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR39_2 Between Pad R41-1(233.807mm,37.032mm) on Top Layer And Pad R39-2(262.763mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR40_2 Between Pad U11-8(68.624mm,225.469mm) on Top Layer And Pad R40-2(251.079mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR39_2 Between Pad U12-4(98.247mm,218.621mm) on Top Layer And Pad R41-1(233.807mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ2_2 Between Pad U1-23(159.55mm,64.935mm) on Top Layer And Pad R4-2(183.134mm,121.972mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR42_2 Between Pad U11-7(68.124mm,225.469mm) on Top Layer And Pad R42-2(222.631mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_ADC Between Pad R47-1(198.628mm,37.54mm) on Top Layer And Pad R43-1(216.789mm,37.032mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR44_2 Between Pad U11-5(67.374mm,226.719mm) on Top Layer And Pad R44-2(211.455mm,38.66mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net Buton3 Between Pad R45-1(145.923mm,40.057mm) on Top Layer And Pad U13-B2A(158.75mm,46.926mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net Buton3 Between Pad U4-38(102.95mm,66.68mm) on Top Layer And Pad R45-1(145.923mm,40.057mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R45-2(145.923mm,38.429mm) on Top Layer And Pad U13-V3(151.765mm,36.767mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net Buton4 Between Pad R46-1(146.05mm,87.809mm) on Top Layer And Pad U14-B2A(158.75mm,93.535mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net Buton4 Between Pad U4-39(102.45mm,66.68mm) on Top Layer And Pad R46-1(146.05mm,87.809mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R46-2(146.05mm,86.181mm) on Top Layer And Pad U14-V3(151.765mm,83.376mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_ADC Between Pad U4-18(100.45mm,58.32mm) on Top Layer And Pad R47-1(198.628mm,37.54mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR5_1 Between Pad U3-A7(167.819mm,62.841mm) on Top Layer And Pad R5-1(232.41mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR5_2 Between Pad U1-4(158.365mm,62.75mm) on Top Layer And Pad R5-2(232.41mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR6_1 Between Pad U3-B6(167.819mm,63.341mm) on Top Layer And Pad R6-1(226.568mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR6_2 Between Pad U1-3(158.365mm,63.25mm) on Top Layer And Pad R6-2(226.568mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad REG1-3(95.45mm,79.5mm) on Top Layer And Pad R7-1(216.408mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR7_2 Between Pad U1-8(159.55mm,61.065mm) on Top Layer And Pad R7-2(216.408mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR8_1 Between Pad U1-9(160.05mm,61.065mm) on Top Layer And Pad R8-1(211.074mm,121.106mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetQ1_2 Between Pad U1-19(161.55mm,64.935mm) on Top Layer And Pad R9-2(205.232mm,122.734mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad REG3-1(70.52mm,153.403mm) on Top Layer And Pad REG2-1(74.4mm,140.05mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Pad REG2-3(69.8mm,140.05mm) on Top Layer And Pad REG3-3(75.12mm,153.403mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U10-13(58.977mm,151.346mm) on Multi-Layer And Pad REG3-1(70.52mm,153.403mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_IRQ Between Pad U10-1(58.977mm,120.866mm) on Multi-Layer And Pad U5-7(111.962mm,146.901mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_DC Between Pad U10-10(58.977mm,143.726mm) on Multi-Layer And Pad U5-12(111.962mm,140.551mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_RESET Between Pad U10-11(58.977mm,146.266mm) on Multi-Layer And Pad U5-9(111.962mm,144.361mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_CS1 Between Pad U10-12(58.977mm,148.806mm) on Multi-Layer And Pad U5-11(111.962mm,141.821mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI4_CS Between Pad U5-26(129.462mm,139.281mm) on Top Layer And Pad U10-15(137.717mm,141.186mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI4_MOSI Between Pad U5-16(111.962mm,135.471mm) on Top Layer And Pad U10-16(137.717mm,138.646mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI4_MISO Between Pad U5-6(111.962mm,148.171mm) on Top Layer And Pad U10-17(137.717mm,136.106mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI4_SCK Between Pad U5-13(111.962mm,139.281mm) on Top Layer And Pad U10-18(137.717mm,133.566mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_MISO Between Pad U10-2(58.977mm,123.406mm) on Multi-Layer And Pad U10-6(58.977mm,133.566mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_MOSI Between Pad U10-3(58.977mm,125.946mm) on Multi-Layer And Pad U10-9(58.977mm,141.186mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_CS2 Between Pad U10-4(58.977mm,128.486mm) on Multi-Layer And Pad U5-10(111.962mm,143.091mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_SCK Between Pad U10-5(58.977mm,131.026mm) on Multi-Layer And Pad U10-8(58.977mm,138.646mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_MISO Between Pad U10-6(58.977mm,133.566mm) on Multi-Layer And Pad U5-31(129.462mm,145.631mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_LED Between Pad U10-7(58.977mm,136.106mm) on Multi-Layer And Pad U5-8(111.962mm,145.631mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_SCK Between Pad U10-8(58.977mm,138.646mm) on Multi-Layer And Pad U5-30(129.462mm,144.361mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SPI3_MOSI Between Pad U10-9(58.977mm,141.186mm) on Multi-Layer And Pad U5-37(129.462mm,153.251mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U11-1(67.374mm,228.719mm) on Top Layer And Pad U11-24(68.124mm,229.469mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net BATT_P+ Between Pad U11-13(71.374mm,226.219mm) on Top Layer And Pad U11-14(71.374mm,226.719mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad U11-15(71.374mm,227.219mm) on Top Layer And Pad U11-16(71.374mm,227.719mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad U11-15(71.374mm,227.219mm) on Top Layer And Pad U12-7(98.247mm,220.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U11-17(71.374mm,228.219mm) on Top Layer And Pad U11-18(71.374mm,228.719mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U11-25(69.374mm,227.469mm) on Top Layer And Pad U11-17(71.374mm,228.219mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC26_2 Between Pad U11-20(70.124mm,229.469mm) on Top Layer And Pad U11-19(70.624mm,229.469mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U11-24(68.124mm,229.469mm) on Top Layer And Pad U11-9(69.124mm,225.469mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net STM32_OTG_E Between Pad U11-6(67.374mm,226.219mm) on Top Layer And Pad U4-40(101.95mm,66.68mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U7-A4_B9(33.355mm,67mm) on Top Layer And Pad U11-9(69.124mm,225.469mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-2(158.365mm,63.75mm) on Top Layer And Pad U1-25(160.3mm,63mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-25(160.3mm,63mm) on Top Layer And Pad U3-B1_A12(167.819mm,65.791mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad U12-5(98.247mm,219.121mm) on Top Layer And Pad U12-6(98.247mm,219.621mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net SYSTEM Between Pad U12-6(98.247mm,219.621mm) on Top Layer And Pad U12-7(98.247mm,220.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U13-V1(151.765mm,41.846mm) on Multi-Layer And Pad U13-B1A(158.75mm,52.007mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U13-B1A(158.75mm,52.007mm) on Multi-Layer And Pad U14-H1(159.385mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U13-V1(151.765mm,41.846mm) on Multi-Layer And Pad U13-H1(159.385mm,29.146mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net ADC6 Between Pad U4-15(98.95mm,58.32mm) on Top Layer And Pad U13-H2(161.925mm,29.146mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U13-V3(151.765mm,36.767mm) on Multi-Layer And Pad U13-H3(164.465mm,29.146mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net ADC5 Between Pad U4-14(98.45mm,58.32mm) on Top Layer And Pad U13-V2(151.765mm,39.306mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U14-V1(151.765mm,88.456mm) on Multi-Layer And Pad U14-B1A(158.75mm,98.615mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U14-B1A(158.75mm,98.615mm) on Multi-Layer And Pad U2-2(161.517mm,122.025mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U14-V1(151.765mm,88.456mm) on Multi-Layer And Pad U14-H1(159.385mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net ADC8 Between Pad U4-17(99.95mm,58.32mm) on Top Layer And Pad U14-H2(161.925mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-V3(151.765mm,83.376mm) on Multi-Layer And Pad U14-H3(164.465mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-H3(164.465mm,75.755mm) on Multi-Layer And Pad U3-B1_A12(167.819mm,65.791mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net ADC7 Between Pad U4-16(99.45mm,58.32mm) on Top Layer And Pad U14-V2(151.765mm,85.915mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-V3(151.765mm,83.376mm) on Multi-Layer And Pad U2-1(161.517mm,119.485mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad U1-6(158.365mm,61.75mm) on Top Layer And Pad U1-5(158.365mm,62.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_ESP32 Between Pad U1-6(158.365mm,61.75mm) on Top Layer And Pad U1-7(159.05mm,61.065mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NRF_CE Between Pad U4-43(100.45mm,66.68mm) on Top Layer And Pad U2-3(164.057mm,119.485mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NRF_CNS Between Pad U4-42(100.95mm,66.68mm) on Top Layer And Pad U2-4(164.057mm,122.025mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI1_SCK Between Pad U4-26(104.88mm,60.25mm) on Top Layer And Pad U2-5(166.597mm,119.485mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI1_MOSI Between Pad U4-28(104.88mm,61.25mm) on Top Layer And Pad U2-6(166.597mm,122.025mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SPI1_MISO Between Pad U4-27(104.88mm,60.75mm) on Top Layer And Pad U2-7(169.137mm,119.485mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NRF_IRQ Between Pad U4-41(101.45mm,66.68mm) on Top Layer And Pad U2-8(169.137mm,122.025mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-A1_B12(167.819mm,59.391mm) on Top Layer And Pad U3-B1_A12(167.819mm,65.791mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U3-A4_B9(167.819mm,60.191mm) on Top Layer And Pad U3-B4_A9(167.819mm,64.991mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR6_1 Between Pad U3-A6(167.819mm,62.341mm) on Top Layer And Pad U3-B6(167.819mm,63.341mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR5_1 Between Pad U3-B7(167.819mm,61.841mm) on Top Layer And Pad U3-A7(167.819mm,62.841mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U7-A4_B9(33.355mm,67mm) on Top Layer And Pad U3-B4_A9(167.819mm,64.991mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net ADC1 Between Pad U9-V2(29.718mm,85.915mm) on Multi-Layer And Pad U4-10(96.52mm,60.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net ADC2 Between Pad U9-H2(39.878mm,75.755mm) on Multi-Layer And Pad U4-11(96.52mm,60.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net ADC3 Between Pad U8-V2(29.718mm,39.306mm) on Multi-Layer And Pad U4-12(96.52mm,59.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net ADC4 Between Pad U8-H2(39.878mm,29.146mm) on Multi-Layer And Pad U4-13(97.95mm,58.32mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net UART3_TX Between Pad U4-21(101.95mm,58.32mm) on Top Layer And Pad U5-36(129.462mm,151.981mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net UART3_RX Between Pad U4-22(102.45mm,58.32mm) on Top Layer And Pad U5-33(129.462mm,148.171mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-23(102.95mm,58.32mm) on Top Layer And Pad U4-35(104.88mm,64.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U4-24(103.45mm,58.32mm) on Top Layer And Pad U4-36(104.88mm,65.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-47(98.45mm,66.68mm) on Top Layer And Pad U4-35(104.88mm,64.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U4-48(97.95mm,66.68mm) on Top Layer And Pad U4-36(104.88mm,65.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-8(96.52mm,61.75mm) on Top Layer And Pad U4-47(98.45mm,66.68mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U4-9(96.52mm,61.25mm) on Top Layer And Pad U4-48(97.95mm,66.68mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC3_1 Between Pad X1-2(88.7mm,66.98mm) on Top Layer And Pad U4-5(96.52mm,63.25mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetC5_1 Between Pad X1-1(88.7mm,56.82mm) on Top Layer And Pad U4-6(96.52mm,62.75mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-1(111.962mm,154.521mm) on Top Layer And Pad U5-42(117.812mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-15(111.962mm,136.741mm) on Top Layer And Pad U5-45(117.812mm,145.321mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-44(120.612mm,148.121mm) on Top Layer And Pad U5-38(129.462mm,154.521mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-51(117.812mm,146.021mm) on Multi-Layer And Pad U5-39(117.812mm,146.721mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-39(117.812mm,146.721mm) on Top Layer And Pad U5-57(118.512mm,146.721mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-52(119.212mm,146.021mm) on Multi-Layer And Pad U5-40(119.212mm,146.721mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-40(119.212mm,146.721mm) on Top Layer And Pad U5-56(119.912mm,146.721mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-57(118.512mm,146.721mm) on Multi-Layer And Pad U5-40(119.212mm,146.721mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-41(120.612mm,146.721mm) on Top Layer And Pad U5-48(120.612mm,147.421mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-53(120.612mm,146.021mm) on Multi-Layer And Pad U5-41(120.612mm,146.721mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-56(119.912mm,146.721mm) on Multi-Layer And Pad U5-41(120.612mm,146.721mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-50(117.812mm,147.421mm) on Multi-Layer And Pad U5-42(117.812mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-42(117.812mm,148.121mm) on Top Layer And Pad U5-55(118.512mm,148.121mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-49(119.212mm,147.421mm) on Multi-Layer And Pad U5-43(119.212mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-43(119.212mm,148.121mm) on Top Layer And Pad U5-54(119.912mm,148.121mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-55(118.512mm,148.121mm) on Multi-Layer And Pad U5-43(119.212mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-48(120.612mm,147.421mm) on Multi-Layer And Pad U5-44(120.612mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-54(119.912mm,148.121mm) on Multi-Layer And Pad U5-44(120.612mm,148.121mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-45(117.812mm,145.321mm) on Top Layer And Pad U5-58(118.512mm,145.321mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-58(118.512mm,145.321mm) on Multi-Layer And Pad U5-46(119.212mm,145.321mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-46(119.212mm,145.321mm) on Top Layer And Pad U5-59(119.912mm,145.321mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-47(120.612mm,145.321mm) on Top Layer And Pad U5-53(120.612mm,146.021mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-59(119.912mm,145.321mm) on Multi-Layer And Pad U5-47(120.612mm,145.321mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-B1_A12(33.355mm,61.4mm) on Top Layer And Pad U7-A1_B12(33.355mm,67.8mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH1(32.78mm,68.92mm) on Multi-Layer And Pad U7-A1_B12(33.355mm,67.8mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_USB Between Pad U7-B4_A9(33.355mm,62.2mm) on Top Layer And Pad U7-A4_B9(33.355mm,67mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR25_1 Between Pad U7-B6(33.355mm,63.85mm) on Top Layer And Pad U7-A6(33.355mm,64.85mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net NetR28_2 Between Pad U7-A7(33.355mm,64.35mm) on Top Layer And Pad U7-B7(33.355mm,65.35mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH2(32.78mm,60.28mm) on Multi-Layer And Pad U7-B1_A12(33.355mm,61.4mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH3(28.6mm,68.92mm) on Multi-Layer And Pad U7-SH1(32.78mm,68.92mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH4(28.6mm,60.28mm) on Multi-Layer And Pad U7-SH2(32.78mm,60.28mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH3(28.6mm,68.92mm) on Multi-Layer And Pad U9-V3(29.718mm,83.375mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U7-SH4(28.6mm,60.28mm) on Multi-Layer And Pad U8-V3(29.718mm,36.766mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U8-V1(29.718mm,41.846mm) on Multi-Layer And Pad U8-B1A(36.703mm,52.006mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U8-V1(29.718mm,41.846mm) on Multi-Layer And Pad U8-H1(37.338mm,29.146mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U8-V3(29.718mm,36.766mm) on Multi-Layer And Pad U8-H3(42.418mm,29.146mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U9-V1(29.718mm,88.455mm) on Multi-Layer And Pad U9-B1A(36.703mm,98.615mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U9-B1A(36.703mm,98.615mm) on Multi-Layer And Track (44.533mm,101.567mm)(44.533mm,111.197mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U9-V1(29.718mm,88.455mm) on Multi-Layer And Pad U9-H1(37.338mm,75.755mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net 3.3V_STM32 Between Pad U9-H1(37.338mm,75.755mm) on Multi-Layer And Track (78.7mm,81.8mm)(95.45mm,81.8mm) on Top Layer 
+   Violation between Un-Routed Net Constraint: Net 5V_VCC Between Track (39.453mm,103.347mm)(39.453mm,111.197mm) on Top Layer And Track (77.7mm,79.5mm)(95.45mm,79.5mm) on Top Layer 
+Rule Violations :343
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.2mm) (Max=1mm) (Preferred=0.254mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.025mm) (Max=10mm) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.2mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.01mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.01mm) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.01mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+   Violation between Net Antennae: Track (39.453mm,103.347mm)(39.453mm,111.197mm) on Top Layer 
+   Violation between Net Antennae: Track (44.533mm,101.567mm)(44.533mm,111.197mm) on Top Layer 
+   Violation between Net Antennae: Track (47.4mm,102.1mm)(47.4mm,113.83mm) on Top Layer 
+   Violation between Net Antennae: Track (77.7mm,79.5mm)(95.45mm,79.5mm) on Top Layer 
+   Violation between Net Antennae: Track (78.7mm,81.8mm)(95.45mm,81.8mm) on Top Layer 
+   Violation between Net Antennae: Track (79.8mm,84.1mm)(95.45mm,84.1mm) on Top Layer 
+Rule Violations :6
+
+Processing Rule : Height Constraint (Min=0mm) (Max=350mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 349
+Waived Violations : 0
+PCB Health Issues : 0
+Time Elapsed        : 00:00:00

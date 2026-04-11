@@ -1,0 +1,116 @@
+Change Physical Footprint: Designator=B1 Old Footprint=SMD TACT SWITCH BUTTON New Footprint=SMD TACT SWITCH BUTTON
+Change Physical Footprint: Designator=B2 Old Footprint=SMD TACT SWITCH BUTTON New Footprint=SMD TACT SWITCH BUTTON
+Change Physical Footprint: Designator=B3 Old Footprint=SMD TACT SWITCH BUTTON New Footprint=SMD TACT SWITCH BUTTON
+Change Physical Footprint: Designator=BATT1 Old Footprint=1043P New Footprint=1043P
+Change Physical Footprint: Designator=BATT2 Old Footprint=1043P New Footprint=1043P
+Change Physical Footprint: Designator=BATT3 Old Footprint=1043P New Footprint=1043P
+Change Physical Footprint: Designator=C1 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C2 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C3 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C4 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C5 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C6 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C7 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C8 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C9 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C10 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C11 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C12 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C13 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C14 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C15 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C16 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C17 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C18 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C19 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C20 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C21 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C22 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C23 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C24 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C25 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C26 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C27 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C28 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=C29 Old Footprint=0603 SMD CAP New Footprint=0603 SMD CAP
+Change Physical Footprint: Designator=D1 Old Footprint=0603 SMD LED New Footprint=0603 SMD LED
+Change Physical Footprint: Designator=D2 Old Footprint=0603 SMD LED New Footprint=0603 SMD LED
+Change Physical Footprint: Designator=D6 Old Footprint=0603 SMD LED New Footprint=0603 SMD LED
+Change Physical Footprint: Designator=D7 Old Footprint=0603 SMD LED New Footprint=0603 SMD LED
+Change Physical Footprint: Designator=J1 Old Footprint=CON2x3_2.54MM New Footprint=CON2x3_2.54MM
+Change Physical Footprint: Designator=J2 Old Footprint=CON1x4_2.54MM New Footprint=CON1x4_2.54MM
+Change Physical Footprint: Designator=J3 Old Footprint=CON2x5_2.54MM New Footprint=CON2x5_2.54MM
+Change Physical Footprint: Designator=J4 Old Footprint=CON2x7_2.54MM New Footprint=CON2x7_2.54MM
+Change Physical Footprint: Designator=J5 Old Footprint=CON1x4_2.54MM New Footprint=CON1x4_2.54MM
+Change Physical Footprint: Designator=J6 Old Footprint=CON1x4_2.54MM New Footprint=CON1x4_2.54MM
+Change Physical Footprint: Designator=J7 Old Footprint=CON1x3_2.54MM New Footprint=CON1x3_2.54MM
+Change Physical Footprint: Designator=J8 Old Footprint=L-KLS1-TF-003-H1.85-R New Footprint=L-KLS1-TF-003-H1.85-R
+Change Physical Footprint: Designator=J10 Old Footprint=CON1x3_2.54MM New Footprint=CON1x3_2.54MM
+Change Physical Footprint: Designator=J11 Old Footprint=CON1x3_2.54MM New Footprint=CON1x3_2.54MM
+Change Physical Footprint: Designator=L1 Old Footprint=IHLP2020CZER1R0M01 New Footprint=IHLP2020CZER1R0M01
+Change Physical Footprint: Designator=L2 Old Footprint=IHLP2020CZER1R0M01 New Footprint=IHLP2020CZER1R0M01
+Change Physical Footprint: Designator=Q1 Old Footprint=SOT23 New Footprint=SOT23
+Change Physical Footprint: Designator=Q2 Old Footprint=SOT23 New Footprint=SOT23
+Change Physical Footprint: Designator=R1 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R2 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R3 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R4 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R5 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R6 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R7 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R8 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R9 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R10 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R11 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R12 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R13 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R14 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R15 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R16 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R17 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R18 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R19 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R20 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R21 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R22 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R23 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R25 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R27 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R28 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R29 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R30 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R31 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R33 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R34 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R35 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R36 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R37 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R38 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R39 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R40 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R41 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R42 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R43 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R44 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R45 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R46 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R47 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=R48 Old Footprint=0603 SMD RES New Footprint=0603 SMD RES
+Change Physical Footprint: Designator=REG1 Old Footprint=SOT-223 New Footprint=SOT-223
+Change Physical Footprint: Designator=REG2 Old Footprint=SOT-223 New Footprint=SOT-223
+Change Physical Footprint: Designator=REG3 Old Footprint=SOT-223 New Footprint=SOT-223
+Change Physical Footprint: Designator=U1 Old Footprint=CP2102N-A02-GQFN24R New Footprint=CP2102N-A02-GQFN24R
+Change Physical Footprint: Designator=U2 Old Footprint=NRF24L01 MODULE New Footprint=NRF24L01 MODULE
+Change Physical Footprint: Designator=U3 Old Footprint=TYPE-C USB4105-GF-A-120 New Footprint=TYPE-C USB4105-GF-A-120
+Change Physical Footprint: Designator=U4 Old Footprint=LQFP-48 New Footprint=LQFP-48
+Change Physical Footprint: Designator=U5 Old Footprint=ESP32-WROVER-B New Footprint=ESP32-WROVER-B
+Change Physical Footprint: Designator=U6 Old Footprint=Ebyte LoRa Modul New Footprint=Ebyte LoRa Modul
+Change Physical Footprint: Designator=U7 Old Footprint=TYPE-C USB4105-GF-A-120 New Footprint=TYPE-C USB4105-GF-A-120
+Change Physical Footprint: Designator=U8 Old Footprint=XDCR_COM-09032 New Footprint=XDCR_COM-09032
+Change Physical Footprint: Designator=U9 Old Footprint=XDCR_COM-09032 New Footprint=XDCR_COM-09032
+Change Physical Footprint: Designator=U10 Old Footprint=ILI9341 2.8" Pitch New Footprint=ILI9341 2.8" Pitch
+Change Physical Footprint: Designator=U11 Old Footprint=WQFN-24 New Footprint=WQFN-24
+Change Physical Footprint: Designator=U12 Old Footprint=TPS61022RWUR New Footprint=TPS61022RWUR
+Change Physical Footprint: Designator=U13 Old Footprint=XDCR_COM-09032 New Footprint=XDCR_COM-09032
+Change Physical Footprint: Designator=U14 Old Footprint=XDCR_COM-09032 New Footprint=XDCR_COM-09032
+Change Physical Footprint: Designator=X1 Old Footprint=HC49-4HSMX Crystal Oscillator New Footprint=HC49-4HSMX Crystal Oscillator

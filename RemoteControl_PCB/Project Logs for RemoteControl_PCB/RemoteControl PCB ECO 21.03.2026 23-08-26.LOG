@@ -1,0 +1,67 @@
+Removed Member From Class: ClassName=RemoteControl Member=J9
+Change Component Footprint: Designator=J4 Old Footprint=CON1x7_2.54MM New Footprint=CON2x7_2.54MM
+Change Component Footprint: Designator=X1 Old Footprint=HC49-S Crystal Oscillator New Footprint=HC49-4HSMX Crystal Oscillator
+Change Component Comment : Designator=C4 Old Comment=0.1 uF 0603 New Comment=0.1uF
+Change Component Comment : Designator=C7 Old Comment=0.1 uF 0603 New Comment=0.1uF
+Change Component Comment : Designator=J7 Old Comment=1x3 CONN 2.54mm New Comment=1x3 CONN
+Change Component Comment : Designator=J10 Old Comment=1x3 CONN 2.54mm New Comment=1x3 CONN
+Change Component Comment : Designator=J4 Old Comment=1x7 CONN New Comment=CON2x7_2.54mm
+Change Component Comment : Designator=X1 Old Comment=8Mhz HC49-S New Comment=HC49-HSMX 8Mhz
+Change Component Comment : Designator=R3 Old Comment=10K 0603 New Comment=10K
+Change Component Comment : Designator=C28 Old Comment=10uF New Comment=22uF
+Change Component Comment : Designator=C3 Old Comment=20 pF 0603 New Comment=20pF
+Change Component Comment : Designator=C5 Old Comment=20 pF 0603 New Comment=20pF
+Change Component Comment : Designator=C6 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C8 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C9 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C10 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C11 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C14 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C15 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C16 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C19 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C20 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C21 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C22 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C23 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C1 Old Comment=100 pF 0603 New Comment=100pF
+Change Component Comment : Designator=C12 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=C13 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=C17 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=C18 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=C24 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=C25 Old Comment=100nF New Comment=10uF
+Change Component Comment : Designator=D2 Old Comment=Blue 0603 New Comment=Green 0603
+Change Component Comment : Designator=D6 Old Comment=BLUE 0603 New Comment=Color
+Change Component Comment : Designator=D7 Old Comment=BLUE 0603 New Comment=Color
+Change Component Comment : Designator=B1 Old Comment=Buton New Comment=TS3612-3X6
+Change Component Comment : Designator=B2 Old Comment=Buton New Comment=TS3612-3X6
+Change Component Comment : Designator=B3 Old Comment=Buton New Comment=TS3612-3X6
+Change Component Comment : Designator=U6 Old Comment=E32-900T20D New Comment=Ebyte Lora - E32-900T20D
+Change Component Comment : Designator=U10 Old Comment=ILI9341 Module 2.8" New Comment=ILI9341 Module
+Change Component Comment : Designator=J8 Old Comment=L-KLS1-TF-003 New Comment=SD card socket
+Change Component Comment : Designator=D1 Old Comment=RED 0603 New Comment=Color
+Change Component Comment : Designator=Q1 Old Comment=SOT23-3 New Comment=S8050 BJT NPN
+Change Component Comment : Designator=Q2 Old Comment=SOT23-3 New Comment=S8050 BJT NPN
+Added Pin To Net: NetName=SDIO_P Pin=U5-4
+Added Pin To Net: NetName=NetJ4_8 Pin=J4-8
+Added Pin To Net: NetName=NetJ4_8 Pin=U6-1
+Added Net: Name=NetJ4_8
+Added Pin To Net: NetName=NetJ4_9 Pin=J4-9
+Added Pin To Net: NetName=NetJ4_9 Pin=U6-2
+Added Net: Name=NetJ4_9
+Added Pin To Net: NetName=NetJ4_10 Pin=J4-10
+Added Pin To Net: NetName=NetJ4_10 Pin=U6-3
+Added Net: Name=NetJ4_10
+Added Pin To Net: NetName=NetJ4_11 Pin=J4-11
+Added Pin To Net: NetName=NetJ4_11 Pin=U6-4
+Added Net: Name=NetJ4_11
+Added Pin To Net: NetName=NetJ4_12 Pin=J4-12
+Added Pin To Net: NetName=NetJ4_12 Pin=U6-5
+Added Net: Name=NetJ4_12
+Added Pin To Net: NetName=NetJ4_13 Pin=J4-13
+Added Pin To Net: NetName=NetJ4_13 Pin=U6-6
+Added Net: Name=NetJ4_13
+Added Pin To Net: NetName=NetJ4_14 Pin=J4-14
+Added Pin To Net: NetName=NetJ4_14 Pin=U6-7
+Added Net: Name=NetJ4_14

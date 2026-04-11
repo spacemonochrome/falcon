@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=5V_LS Pin=J2-1
+Change Component Comment : Designator=U10 Old Comment=ILI9341 Module 2.8" New Comment=ILI9341 Module
+Change Component Comment : Designator=J8 Old Comment=SD Card New Comment=SD card socket
+Added Pin To Net: NetName=5V_VCC Pin=J2-1
+Added Member To Class: ClassName=RemoteControl Member=Component U4 STM32F103C8T6

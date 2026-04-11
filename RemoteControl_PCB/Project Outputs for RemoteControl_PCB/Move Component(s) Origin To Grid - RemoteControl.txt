@@ -1,0 +1,122 @@
+Move Component(s) Origin to Grid
+Filename     : C:\Users\hfk47\Documents\GitHub\falcon\RemoteControl_PCB\RemoteControl.PcbDoc
+Date         : 28.03.2026
+Time         : 23:57:50
+Time Elapsed : 00:00:00
+
+
+    Small Component J7-1x3 CONN (50.4mm,115.56mm) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component J4-CON2x7_2.54mm (31.833mm,119.237mm) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component J3-CON2x5_2.54mm (187.6mm,105.86mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U10-ILI9341 Module (98.982mm,137.757mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R48-2.2K (204.47mm,38.354mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R30-2.2K (192.786mm,38.227mm) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component J1-Header (114.2mm,79.64mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SIP Component J2-1x4 CONN (114.9mm,56.317mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component X1-HC49-HSMX 8Mhz (101.4mm,64mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U14-COM-09032 Joystick Pad (161.925mm,85.915mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U13-COM-09032 Joystick Pad (161.925mm,39.306mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT SIP Component U12-TPS61022RWUR (100.5mm,42.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    LCC Component U11-BQ25616 (74mm,39.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    Component U9-COM-09032 Joystick Pad (39.878mm,85.915mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U8-COM-09032 Joystick Pad (39.878mm,40.406mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SIP Component U7-TYPE-C USB4105-GF-A-120 (28.6mm,64.6mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SIP Component U6-E32-900T20D (35.533mm,141.837mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component U5-ESP32-WROVER-B (98.4mm,146.84mm) on Top Layer - Component pads are OFF grid. No action taken.
+    LCC Component U4-STM32F103C8T6 (100.2mm,76.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SIP Component U3-TYPE-C USB4105-GF-A-120 (172.574mm,62.591mm) on Top Layer - Component pads are OFF grid. No action taken.
+    DIP Component U2-NRF24L01 Module (166.089mm,117.58mm) on Top Layer - Component pads are OFF grid. No action taken.
+    LCC Component U1-CP2102N-A02-GQFN24R (160.3mm,63mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    Component REG2-AMS1117-3.3V (79.9mm,119.9mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    Component REG1-AMS1117 - 3.3V - SOT223 (73.1mm,70.2mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R44-260R (87mm,49.1mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R42-260R (100.1mm,54.2mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R40-220R (119.2mm,52.9mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R38-220R (120.3mm,48mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R37-10K (117.4mm,44.8mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R36-10K (111mm,40.1mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R47-47.5K (75.3mm,49.2mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R46-10K (146.05mm,86.995mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R45-10K (145.923mm,39.243mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R35-10K (114.4mm,41.6mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R43-22.1K (80mm,49.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R41-100K (83mm,38mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R39-732K (85.8mm,38mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R34-10K (54.9mm,75.9mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R33-10K (51.7mm,51.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R31-5.1K (38.2mm,61.6mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R29-5.1K (38.2mm,66.1mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R28-22R (42.1mm,63.2mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R27-22R (42.1mm,67.9mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R25-1.5K (46.7mm,62.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R23-10K (187.833mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R22-10K (211.201mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R21-10K (205.359mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R20-10K (199.517mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R19-10K (193.675mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R18-260R (217.043mm,51.181mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R17-260R (261.112mm,57.658mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R16-470R (144.1mm,64.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R15-5.1K (151.2mm,68.2mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R14-5.1K (155.9mm,68.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R13-470R (146.8mm,61.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R12-47.5K (162.4mm,68.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R11-10K (170.9mm,70.6mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R10-10K (149.2mm,64.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R9-10K (155.4mm,63.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R8-2K (163.8mm,58.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R7-22.1K (159mm,56.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R6-22R (151mm,56.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R5-22R (145.2mm,52.1mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R4-10K (165.2mm,69.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component R2-100K (239.649mm,70.866mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R1-100K (233.299mm,73.406mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component R3-10K (256.794mm,62.865mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component Q2-S8050 BJT NPN (144.8mm,57.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component Q1-S8050 BJT NPN (144.6mm,70.1mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component L1-IHLP2020CZER1R0M01 (107.847mm,48.3mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component L2-IHLP2020CZER1R0M01 (82.6mm,43.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    Small Component J11-1x3 CONN (116.3mm,65.56mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Small Component J10-1x3 CONN (52.5mm,151.36mm) on Top Layer - Component pads are OFF grid. No action taken.
+    Component J8-SD card socket (121.45mm,158.5mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SIP Component J6-1x4 CONN (84.2mm,56.343mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SIP Component J5-1x4 CONN (116.6mm,96.657mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D7-Color (94mm,53.2mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D6-Color (111mm,54.1mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D2-Green 0603 (223.139mm,50.292mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component D1-Color (233.426mm,50.292mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C25-10uF (247.657mm,119.641mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C24-10uF (247.657mm,113.799mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C23-10uF (247.657mm,107.957mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C22-10uF (247.657mm,102.115mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C21-10uF (247.657mm,96.781mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C20-10uF (247.657mm,90.939mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C19-10uF (247.657mm,85.097mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C28-22uF (88.8mm,38.3mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C18-10uF (212.8mm,94.014mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C17-10uF (210.3mm,90.786mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C16-10uF (207.2mm,90.514mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C15-10uF (200.1mm,93.714mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C14-10uF (204.2mm,91.014mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C13-10uF (210.243mm,79.945mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C12-10uF (215.577mm,90.486mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C11-10uF (205.29mm,96.582mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C10-10uF (199.575mm,87.438mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C9-10uF (210.243mm,75.881mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C7-0.1uF (152.2mm,63.5mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component C6-10uF (232.791mm,66.04mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C5-20pF (105.3mm,68.9mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C4-0.1uF (154.5mm,57.7mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component C3-20pF (97.5mm,68.9mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C2-4.7uF (148.4mm,69.3mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component C1-100pF (251.206mm,68.505mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C29-10uF (117.7mm,38.4mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component C27-4.7uF (88.3mm,43.3mm) on Top Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component C26-47nF (107.2mm,39.7mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    Component BATT3-Keystone 1043P 18650 Battery Holder (130.897mm,67.2mm) on Bottom Layer - Component pads are OFF grid. No action taken.
+    Component BATT2-Keystone 1043P 18650 Battery Holder (101.097mm,67.2mm) on Bottom Layer - Component pads are OFF grid. No action taken.
+    Component BATT1-Keystone 1043P 18650 Battery Holder (71.297mm,67.2mm) on Bottom Layer - Component pads are OFF grid. No action taken.
+    SMT Small Component B3-TS3612-3X6 (134.5mm,66.8mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component B2-TS3612-3X6 (135mm,51.7mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+    SMT Small Component B1-TS3612-3X6 (283.9mm,95.8mm) on Top Layer - Component origin is already ON grid. - Component pads are OFF grid. No action taken.
+count : 114

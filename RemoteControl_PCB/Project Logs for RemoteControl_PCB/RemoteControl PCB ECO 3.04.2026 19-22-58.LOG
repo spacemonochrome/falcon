@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=5V_VCC Pin=C24-1
+Removed Pin From Net: NetName=GND Pin=C24-2
+Removed Pin From Net: NetName=5V_VCC Pin=C25-1
+Removed Pin From Net: NetName=GND Pin=C25-2
+Removed Member From Class: ClassName=RemoteControl Member=C24
+Removed Member From Class: ClassName=RemoteControl Member=C25
